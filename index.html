@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GiGi &amp; Vente</title>
+<meta name="claude:search" content="Site vitrine d'une enseigne de crêpes. On y trouve un accueil, une grille de produits avec prix et bouton de commande, et un historique. Style crème et rouge brique, en HTML et CSS.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div>
+  <a class="logo" href="#accueil">Gil &amp; Crepes</a>
+  <nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#produits">Découvrir les produits</a>
+    <a href="#historique">Historique</a>
+  </nav>
+  </div>
+</header>
+
+<main>
+<section id="accueil" class="zone">
+  <div class="hero">
+    <div>
+      <h1>Le goût de la flamme, fait maison.</h1>
+      <p>Des crepes préparées chaque matin pour le bonheur de tous .</p>
+      <a class="btn" href="#produits">Découvrir les produits</a>
+    </div>
+    <img class="visuel" src="images/crepes.jpg" alt="Assiette de crêpes">
+  </div>
+  <div class="grille accueil-grille">
+    <article>
+      <h3>Pile sauce chocolat</h3>
+      <img class="visuel" src="images/crepes-sauce-chocolat.jpg" alt="Pile sauce chocolat" style="object-position: 50% 30%">
+      <span class="prix">500 FCFA</span>
+      <a class="commander" href="https://wa.me/?text=Bonjour%2C%20je%20voudrais%20commander%20%3A%20Pile%20sauce%20chocolat%20%282000%20FCFA%29" target="_blank" rel="noopener">Commander</a>
+    </article>
+    <article>
+      <h3>Pancakes tout chocolat</h3>
+      <img class="visuel" src="images/pancakes-chocolat.jpg" alt="Pancakes tout chocolat" style="object-position: 50% 100%">
+      <span class="prix">300 FCFA</span>
+      <a class="commander" href="https://wa.me/?text=Bonjour%2C%20je%20voudrais%20commander%20%3A%20Pancakes%20tout%20chocolat%20%282500%20FCFA%29" target="_blank" rel="noopener">Commander</a>
+    </article>
+    <article>
+      <h3>Crêpes nature</h3>
+      <img class="visuel" src="images/crepes-nature.jpg" alt="Crêpes nature">
+      <span class="prix">200 FCFA</span>
+      <a class="commander" href="https://wa.me/?text=Bonjour%2C%20je%20voudrais%20commander%20%3A%20Cr%C3%AApes%20nature%20%283000%20FCFA%29" target="_blank" rel="noopener">Commander</a>
+    </article>
+    <article>
+      <h3>Crêpes pliées</h3>
+      <img class="visuel" src="images/crepes-pliees.jpg" alt="Crêpes pliées">
+      <span class="prix">300 FCFA</span>
+      <a class="commander" href="https://wa.me/?text=Bonjour%2C%20je%20voudrais%20commander%20%3A%20Cr%C3%AApes%20pli%C3%A9es%20%283500%20FCFA%29" target="_blank" rel="noopener">Commander</a>
+    </article>
+    <article>
+      <h3>Crêpes au cacao</h3>
+      <img class="visuel" src="images/crepes-cacao.jpg" alt="Crêpes au cacao" style="object-position: 50% 65%">
+      <span class="prix"> 500FCFA</span>
+      <a class="commander" href="https://wa.me/?text=Bonjour%2C%20je%20voudrais%20commander%20%3A%20Cr%C3%AApes%20au%20cacao%20%282000%20FCFA%29" target="_blank" rel="noopener">Commander</a>
+    </article>
+    <article>
+      <h3>Pancakes nature</h3>
+      <img class="visuel" src="images/pancakes-nature.jpg" alt="Pancakes nature" style="object-position: 50% 70%">
+      <span class="prix">500 FCFA</span>
+      <a class="commander" href="https://wa.me/?text=Bonjour%2C%20je%20voudrais%20commander%20%3A%20Pancakes%20nature%20%282500%20FCFA%29" target="_blank" rel="noopener">Commander</a>
+    </article>
+    <article>
+      <h3>Crêpes banane chocolat</h3>
+      <img class="visuel" src="images/crepes-banane-chocolat.jpg" alt="Crêpes banane chocolat">
+      <span class="prix">500 FCFA</span>
+      <a class="commander" href="https://wa.me/?text=Bonjour%2C%20je%20voudrais%20commander%20%3A%20Cr%C3%AApes%20banane%20chocolat%20%283000%20FCFA%29" target="_blank" rel="noopener">Commander</a>
+    </article>
+    <article>
+      <h3>Assiette de crêpes</h3>
+      <img class="visuel" src="images/crepes.jpg" alt="Assiette de crêpes">
+      <span class="prix">1000 FCFA</span>
+      <a class="commander" href="https://wa.me/?text=Bonjour%2C%20je%20voudrais%20commander%20%3A%20Assiette%20de%20cr%C3%AApes%20%283500%20FCFA%29" target="_blank" rel="noopener">Commander</a>
+    </article>
+  </div>
+</section>
+
+<section id="produits" class="zone">
+  <h2>Découvrir les produits</h2>
+  <p class="tous">Tous</p>
+  <div class="grille">
+    <article>
+      <h3>Pile sauce chocolat</h3>
+      <img class="visuel" src="images/crepes-sauce-chocolat.jpg" alt="Pile sauce chocolat" style="object-position: 50% 30%">
+      <span class="prix">500 FCFA</span>
+      <a class="commander" href="https://wa.me/?text=Bonjour%2C%20je%20voudrais%20commander%20%3A%20Pile%20sauce%20chocolat%20%282000%20FCFA%29" target="_blank" rel="noopener">Commander</a>
+    </article>
+    <article>
+      <h3>Pancakes tout chocolat</h3>
+      <img class="visuel" src="images/pancakes-chocolat.jpg" alt="Pancakes tout chocolat" style="object-position: 50% 100%">
+      <span class="prix">300 FCFA</span>
+      <a class="commander" href="https://wa.me/?text=Bonjour%2C%20je%20voudrais%20commander%20%3A%20Pancakes%20tout%20chocolat%20%282500%20FCFA%29" target="_blank" rel="noopener">Commander</a>
+    </article>
+    <article>
+      <h3>Crêpes nature</h3>
+      <img class="visuel" src="images/crepes-nature.jpg" alt="Crêpes nature">
+      <span class="prix">200 FCFA</span>
+      <a class="commander" href="https://wa.me/?text=Bonjour%2C%20je%20voudrais%20commander%20%3A%20Cr%C3%AApes%20nature%20%283000%20FCFA%29" target="_blank" rel="noopener">Commander</a>
+    </article>
+    <article>
+      <h3>Crêpes pliées</h3>
+      <img class="visuel" src="images/crepes-pliees.jpg" alt="Crêpes pliées">
+      <span class="prix">300 FCFA</span>
+      <a class="commander" href="https://wa.me/?text=Bonjour%2C%20je%20voudrais%20commander%20%3A%20Cr%C3%AApes%20pli%C3%A9es%20%283500%20FCFA%29" target="_blank" rel="noopener">Commander</a>
+    </article>
+    <article>
+      <h3>Crêpes au cacao</h3>
+      <img class="visuel" src="images/crepes-cacao.jpg" alt="Crêpes au cacao" style="object-position: 50% 65%">
+      <span class="prix">500 FCFA</span>
+      <a class="commander" href="https://wa.me/?text=Bonjour%2C%20je%20voudrais%20commander%20%3A%20Cr%C3%AApes%20au%20cacao%20%282000%20FCFA%29" target="_blank" rel="noopener">Commander</a>
+    </article>
+    <article>
+      <h3>Pancakes nature</h3>
+      <img class="visuel" src="images/pancakes-nature.jpg" alt="Pancakes nature" style="object-position: 50% 70%">
+      <span class="prix">500 FCFA</span>
+      <a class="commander" href="https://wa.me/?text=Bonjour%2C%20je%20voudrais%20commander%20%3A%20Pancakes%20nature%20%28500%20FCFA%29" target="_blank" rel="noopener">Commander</a>
+    </article>
+    <article>
+      <h3>Crêpes banane chocolat</h3>
+      <img class="visuel" src="images/crepes-banane-chocolat.jpg" alt="Crêpes banane chocolat">
+      <span class="prix">1000 FCFA</span>
+      <a class="commander" href="https://wa.me/?text=Bonjour%2C%20je%20voudrais%20commander%20%3A%20Cr%C3%AApes%20banane%20chocolat%20%283000%20FCFA%29" target="_blank" rel="noopener">Commander</a>
+    </article>
+    <article>
+      <h3>Assiette de crêpes</h3>
+      <img class="visuel" src="images/crepes.jpg" alt="Assiette de crêpes">
+      <span class="prix">1000 FCFA</span>
+      <a class="commander" href="https://wa.me/?text=Bonjour%2C%20je%20voudrais%20commander%20%3A%20Assiette%20de%20cr%C3%AApes%20%283500%20FCFA%29" target="_blank" rel="noopener">Commander</a>
+    </article>
+  </div>
+</section>
+
+<section id="historique" class="zone">
+  <h2>Notre historique</h2>
+  <p><small>Dates et événements d'exemple.</small></p>
+  <ol class="frise">
+<li><b>2018</b><h3>Le premier grill</h3>Une amour pour la patisserie .</li>
+<li><b>2020</b><h3>La livraison</h3>Nos crepes  et marie choco arrivent directement chez les clients du quartier.</li>
+<li><b>2026</b><h3>Une nouvelle image</h3>Nouveau site et nouvelle carte.</li>
+</ol>
+</section>
+</main>
+
+<aside class="annonce"><h2>Certains articles seront bientôt disponibles</h2><p>Restez connectés avec nous !</p></aside>
+
+<footer>
+  <p><b>Contactez-nous :</b> +242 06 836 7249</p>
+  <p><a href="tel:+242068367249">Appeler</a><a href="sms:+242068367249">Envoyer un SMS</a></p>
+  © Crepes &amp; Gil (projet de démonstration)
+</footer>
+</body>
+</html>

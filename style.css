@@ -1,0 +1,204 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f4ecdf;
+  color: #3b1d12;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, serif;
+  line-height: 1.2;
+}
+
+/* Bloc centré utilisé par les trois rubriques */
+.zone {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+header {
+  position: sticky;   /* reste en haut de l'écran */
+  top: 0;
+  background: #faf5ec;
+  padding: 15px 20px;
+}
+
+header div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  color: #b93a1c;
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a {
+  display: inline-block;
+  padding: 8px 10px;
+  color: #3b1d12;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #e20606;
+}
+
+#produits,
+#historique {
+  display: none;
+}
+
+/* La rubrique cliquée dans le menu s'affiche */
+#produits:target,
+#historique:target {
+  display: block;
+}
+
+/* L'accueil se cache quand une autre rubrique est ouverte */
+main:has(#produits:target, #historique:target) #accueil {
+  display: none;
+}
+
+/* Évite que le header cache le titre */
+section {
+  scroll-margin-top: 200px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  background: #b93a1c;
+  color: white;
+  border-radius: 10px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.accueil-grille {
+  margin-top: 30px;
+}
+
+article {
+  background: white;
+  border-radius: 14px;
+  padding: 18px;
+}
+
+/* Emplacement d'image */
+.visuel {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  aspect-ratio: 4 / 3;   
+  border: 2px dashed #c9b29f;
+  border-radius: 10px;
+}
+
+
+img.visuel {
+  object-fit: contain;    /* image entière, non déformée */
+  border: none;
+}
+
+/* Dans les cartes, la photo remplit tout le cadre */
+article img.visuel {
+  object-fit: cover;
+}
+
+/* Étiquette de prix et étiquette "Tous" */
+.prix,
+.tous {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 6px 15px;
+  background: #b93a1c;
+  color: white;
+  border-radius: 50px;
+  font-weight: bold;
+}
+
+.tous {
+  margin: 0 0 20px;
+}
+
+/* Bouton WhatsApp */
+.commander {
+  display: block;
+  margin-top: 12px;
+  padding: 11px;
+  background: #114e27;
+  color: white;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.frise {
+  list-style: none;
+  padding-left: 20px;
+  border-left: 4px solid #b93a1c;
+}
+
+.frise li {
+  margin-bottom: 30px;
+}
+
+.frise b {
+  color: #b93a1c;
+  font-size: 22px;
+}
+
+.frise h3 {
+  margin: 5px 0;
+}
+
+.annonce {
+  padding: 25px 20px;
+  background: #faf5ec;
+  border-top: 3px solid #b93a1c;
+  text-align: center;
+}
+
+footer {
+  padding: 20px;
+  background: #3b1d12;
+  color: white;
+  text-align: center;
+}
+
+footer a {
+  margin: 0 10px;
+  color: white;
+}
