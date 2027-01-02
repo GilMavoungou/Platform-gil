@@ -1,3 +1,4 @@
+
 * {
   box-sizing: border-box;
 }
@@ -56,6 +57,7 @@ nav a:hover {
   color: #e20606;
 }
 
+/* Produits et Historique sont cachés au départ */
 #produits,
 #historique {
   display: none;
@@ -120,11 +122,10 @@ article {
   justify-content: center;
   align-items: center;
   width: 100%;
-  aspect-ratio: 4 / 3;   
+  aspect-ratio: 4 / 3;    /* largeur 4, hauteur 3 */
   border: 2px dashed #c9b29f;
   border-radius: 10px;
 }
-
 
 img.visuel {
   object-fit: contain;    /* image entière, non déformée */
